@@ -1,4 +1,4 @@
-
+# Redis Startup Sequence - بخش اول `main()`
 
 # 🎯 ایده اصلی
 
